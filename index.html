@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Expense Tracker App</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <h1>Expense Tracker</h1>
+            <div class="intro">
+                <div class="budget">
+                    <p>Budget</p>
+                    $<span id="budget">0</span>
+                </div>
+                <div class="expenses">
+                    <p>Expenses</p>
+                    $<span id="expenses">0</span>
+                </div>
+                <div class="balance">
+                    <p>Balance</p>
+                    $<span id="balance">0</span>
+                </div>
+            </div>
+            <div class="form">
+                <h3>Set Budget</h3>
+                <form autocomplete="off">
+                    <input type="number" id="budget-amount" name="amount" placeholder="Enter amount..." required />
+                    <button id="set-budget">Set Budget</button>
+                </form>
+            </div>
+            <div class="form">
+                <h3>Add Expense</h3>
+                <form autocomplete="off">
+                    <input type="text" id="expense-name" name="name" placeholder="Enter name..." required />
+                    <select id="expense-category" name="category">
+                        <option value="">Select category</option>
+                        <option value="Food">Food</option>
+                        <option value="Housing">Housing</option>
+                        <option value="Transport">Transport</option>
+                        <option value="Entertainment">Entertainment</option>
+                        <option value="Travel">Travel</option>
+                        <option value="Clothes">Clothes</option>
+                        <option value="Others">Others</option>
+                    </select>
+                    <input type="number" id="expense-amount" name="amount" placeholder="Enter amount..." required />
+                    <button id="add-expense">Add Expense</button>
+                </form>
+            </div>
+            <div class="expenses-list">
+                <h2>Expenses List</h2>
+                <table id="expenses-data">
+                    <thead>
+                        <tr>
+                            <th class="id">ID</th>
+                            <th class="name-head">Name</th>
+                            <th class="category-head">Category</th>
+                            <th class="amount-head">Amount</th>
+                            <th class="action">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="expense-list"></tbody>
+                </table>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
